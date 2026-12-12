@@ -19,7 +19,6 @@ test.describe('Login Test suite', () => {
     })
 });
 
-/*
 test('verify invalid login', async ({
     loginPage,
 }) => {
@@ -29,4 +28,4 @@ test('verify invalid login', async ({
         'wrong_password',
     );
     await expect(loginPage.errorMessage).toBeVisible();
-}); */
+}); 
