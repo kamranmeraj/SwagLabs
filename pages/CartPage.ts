@@ -20,4 +20,8 @@ export class CartPage {
   async checkout(): Promise<void> {
     await this.checkoutButton.click();
   }
+<<<<<<< Updated upstream
 }
+=======
+}
+>>>>>>> Stashed changes

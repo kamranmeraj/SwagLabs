@@ -33,4 +33,8 @@ export class CheckoutPage {
   async expectOrderComplete(): Promise<void> {
     await expect(this.confirmation).toBeVisible();
   }
+<<<<<<< Updated upstream
 }
+=======
+}
+>>>>>>> Stashed changes
