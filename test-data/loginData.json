@@ -1,15 +1,4 @@
 {
-<<<<<<< Updated upstream
-    "validUser": {
-        "username": "standard_user",
-        "password": "secret_sauce"
-    },
-    "invalidUser": {
-        "username": "invalid_user",
-        "password": "wrong_password"
-    }
-}
-=======
   "validUser": {
     "username": "standard_user",
     "password": "secret_sauce"
@@ -23,4 +12,3 @@
     "password": "secret_sauce"
   }
 }
->>>>>>> Stashed changes

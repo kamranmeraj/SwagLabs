@@ -11,12 +11,12 @@ test('user can add a product to cart and complete checkout @smoke', async ({ pag
   const cartPage = new CartPage(page);
   const checkoutPage = new CheckoutPage(page);
 
-  await loginPage.open();
+  await loginPage.navigateToLoginPage();
   await loginPage.login(loginData.validUser.username, loginData.validUser.password);
-  await productsPage.expectLoaded();
+  await expect(productsPage.pageTitle).toHaveText('Products');
 
   const productName = 'Sauce Labs Backpack';
-  await productsPage.addProductToCart(productName);
+  await productsPage.firstProductToCart();
   await productsPage.openCart();
 
   await cartPage.expectProductInCart(productName);
